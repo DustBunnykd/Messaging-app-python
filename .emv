@@ -1,0 +1,4 @@
+MYSQL_HOST= 'localhost'
+MYSQL_USER= 'root'
+MYSQL_PASSWORD= '#W15w2020#'
+MYSQL_DB= 'college'
